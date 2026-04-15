@@ -16,11 +16,11 @@
     		pkgs.uv
     		pkgs.gcc
     		pkgs.gnumake
+		python311
           ];
 
           shellHook = ''
-            source .venv/bin/activate
-            uv sync
+	  	zsh
           '';
         };
       });
