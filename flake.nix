@@ -16,7 +16,7 @@
     		pkgs.uv
     		pkgs.gcc
     		pkgs.gnumake
-		python311
+    		python311
           ];
 
           shellHook = ''
